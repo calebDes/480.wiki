@@ -7,13 +7,13 @@
 * spam F11 on reboot and select the USB
 * configure the interfaces:
 **network information:**
-*IPMI: 192.168.7.35
-*HyperVisor: super25
-*ESXi: 192.168.7.35
-*static ip: 192.168.7.35
-*subnet: 255.255.255.0
-*gateway: 192.168.7.25
-*DNS: 192.168.4.4/192.168.4.5
+* IPMI: 192.168.7.35
+* HyperVisor: super25
+* ESXi: 192.168.7.35
+* static ip: 192.168.7.35
+* subnet: 255.255.255.0
+* gateway: 192.168.7.25
+* DNS: 192.168.4.4/192.168.4.5
 **Switch to ESXI**
 * switch wire to ESXI
 * connect via the new IP
