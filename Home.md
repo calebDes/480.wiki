@@ -1,7 +1,7 @@
 Welcome to the 480 wiki!
 
 **network information:**
-IPMI (temporary): 192.168.7.35
+IPMI: 192.168.7.35
 HyperVisor: super25
 ESXi: 192.168.7.35
 vyos-480xeth0: 192.168.3.65
