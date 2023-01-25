@@ -1,0 +1,32 @@
+**enable ssh**
+*  via ESXI host client in the actions tab
+**Create new Directory**
+![image](https://user-images.githubusercontent.com/58434225/214589584-42dea2f0-bbf0-42de-ab1f-f4fbb147bebd.png)
+View directory via ssh
+![image](https://user-images.githubusercontent.com/58434225/214590838-a6fe2e8a-2d39-4489-b211-c7463b9d1953.png)
+wget vyos iso link (http://192.168.3.120:8000/vyos-1.4-rolling-202301111512-amd64.iso)
+![image](https://user-images.githubusercontent.com/58434225/214596078-71cfd784-7993-441b-a1b2-4936206607f9.png)
+wget ubuntu iso link (http://192.168.3.120:8000/xubuntu-22.04.1-desktop-amd64.iso)
+![image](https://user-images.githubusercontent.com/58434225/214597003-212dd22a-bbf0-40c7-90b6-2033e0e351e2.png)
+add new virtual switch
+![image](https://user-images.githubusercontent.com/58434225/214598318-bb21721b-4260-44ee-81f3-c9a239ae81df.png)
+add port group to new switch
+![image](https://user-images.githubusercontent.com/58434225/214599100-f1e2f465-f713-4747-bccd-32c253697e10.png)
+create a virtual machine
+![image](https://user-images.githubusercontent.com/58434225/214601964-30681e9b-b245-4f79-bbc0-cdb54c31a38e.png)
+![image](https://user-images.githubusercontent.com/58434225/214602418-821abab2-541a-4990-bb8e-e2a33d005b24.png)
+![image](https://user-images.githubusercontent.com/58434225/214602604-eac83dfc-2c32-40cc-a7f4-8aff5eb226a7.png)
+![image](https://user-images.githubusercontent.com/58434225/214603499-2a47dc8e-20f9-44fa-86be-56fa706997fd.png)
+![image](https://user-images.githubusercontent.com/58434225/214603622-ca0c3c13-b95b-4949-9a62-b75f2e8f3afd.png)
+in CD/DVD drive 1 change to data ISO store and use the vyos ISO  
+![image](https://user-images.githubusercontent.com/58434225/214603933-8a74b61b-3637-48e9-ba21-b5285866e9ea.png)
+![image](https://user-images.githubusercontent.com/58434225/214604592-c5b7df3f-002e-45aa-ae84-eb47de8aa615.png)
+access virtual machine and install image
+![image](https://user-images.githubusercontent.com/58434225/214605725-b098e838-76b4-4951-ac38-c2f145649c9c.png)
+![image](https://user-images.githubusercontent.com/58434225/214606347-8def9a70-1939-473d-9fcc-364ef06826f8.png)
+
+
+
+
+
+
