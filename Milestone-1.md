@@ -24,6 +24,28 @@ in CD/DVD drive 1 change to data ISO store and use the vyos ISO
 access virtual machine and install image
 ![image](https://user-images.githubusercontent.com/58434225/214605725-b098e838-76b4-4951-ac38-c2f145649c9c.png)
 ![image](https://user-images.githubusercontent.com/58434225/214606347-8def9a70-1939-473d-9fcc-364ef06826f8.png)
+**Configure vyos**
+![image](https://user-images.githubusercontent.com/58434225/214609002-985de367-e09d-424c-a012-4a8822a3b196.png)
+![image](https://user-images.githubusercontent.com/58434225/214610151-a9ea5286-ede3-4c1d-9b95-9de91e143b4b.png)
+![image](https://user-images.githubusercontent.com/58434225/214611162-492e2c08-f10e-4253-98f8-397e5b9af541.png)
+**Take Base snapshot**
+**update network adapter**
+![image](https://user-images.githubusercontent.com/58434225/214613567-4c80e9f4-e7da-4115-b4f6-0e2a3afc807f.png)
+![image](https://user-images.githubusercontent.com/58434225/214615456-c381056e-ec41-4b72-8903-56e16dc9643c.png)
+**ping 192.168.7.250**
+![image](https://user-images.githubusercontent.com/58434225/214615717-8ececfc7-97cd-4356-bf18-ab8208abc604.png)
+![image](https://user-images.githubusercontent.com/58434225/214618009-13fcfeb3-b265-431c-a508-e0106d708b4b.png)
+![image](https://user-images.githubusercontent.com/58434225/214619287-eeb14cd9-6a7d-47ea-a98b-fca00d6233b9.png)
+![image](https://user-images.githubusercontent.com/58434225/214619472-5fc9cfba-79d2-43a3-8b6c-6d9fc7f7d35c.png)
+**DNS works and can ping out to the internet**
+![image](https://user-images.githubusercontent.com/58434225/214619768-49dca971-7834-4396-b7ab-966a21e7e760.png)
+**my interfaces on vyos**
+![image](https://user-images.githubusercontent.com/58434225/214619948-7a2de895-57b0-4a4c-bc43-98d2cfa20cfc.png)
+
+
+
+
+
 
 
 
