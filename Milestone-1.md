@@ -41,14 +41,28 @@ access virtual machine and install image
 ![image](https://user-images.githubusercontent.com/58434225/214619768-49dca971-7834-4396-b7ab-966a21e7e760.png)
 **my interfaces on vyos**
 ![image](https://user-images.githubusercontent.com/58434225/214619948-7a2de895-57b0-4a4c-bc43-98d2cfa20cfc.png)
-
-
-
-
-
-
-
-
-
-
+**Xubuntu and proof**
+* create virtual machine
+![image](https://user-images.githubusercontent.com/58434225/215904577-da7ab020-a9bd-4f53-878d-11d78c45eff8.png)
+![image](https://user-images.githubusercontent.com/58434225/215904861-7320969b-240c-4680-a2ca-c7defebbe691.png)
+![image](https://user-images.githubusercontent.com/58434225/215904959-d431fd21-0037-4e6e-b421-8274e4acae0c.png)
+![image](https://user-images.githubusercontent.com/58434225/215905135-4b928e48-2bb7-40fa-ac93-d04509979510.png)
+![image](https://user-images.githubusercontent.com/58434225/215905340-7e8b60d0-c1c7-4a16-ba6b-a1c50e7def9b.png)
+![image](https://user-images.githubusercontent.com/58434225/215905632-58932ea8-bddc-44f7-9ea0-0cc4dcfc6ca6.png)
+**ubuntu start up**
+![image](https://user-images.githubusercontent.com/58434225/215906345-083cdbce-580e-4f3c-9aea-ce7e55e3f848.png)
+![image](https://user-images.githubusercontent.com/58434225/215909617-e9b45818-399f-4316-b4d7-593ff732beb1.png)
+![image](https://user-images.githubusercontent.com/58434225/215910079-e9c9df0c-ff59-443a-9bfd-83b617e33400.png)
+**after set up switch back to host drive**
+![image](https://user-images.githubusercontent.com/58434225/215912193-239abc7b-ebe1-47da-b538-b5abae5867ee.png)
+**take snapshot**
+![image](https://user-images.githubusercontent.com/58434225/215912403-5631a462-5098-4a62-b861-2d071526e119.png)
+**swap to wan**
+![image](https://user-images.githubusercontent.com/58434225/215912537-f30439cb-5341-450c-b41f-463000fdf765.png)
+**set up manual connection**
+![image](https://user-images.githubusercontent.com/58434225/215913357-7d53d052-3c42-4f78-a3a7-baa98593881d.png)
+**set hostname**
+![image](https://user-images.githubusercontent.com/58434225/215913620-ebd2f6d9-83ae-498a-8332-c2bf1a8452cd.png)
+**proof of access to internet**
+![image](https://user-images.githubusercontent.com/58434225/215913825-8d69cb85-8fc8-43c8-b154-fa853eebcb5d.png)
 
