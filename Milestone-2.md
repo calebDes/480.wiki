@@ -10,6 +10,7 @@
 * change update settings to manual
 * set date and time
 * apply all updates and wait 
+
 **Day 2**
 * update of windows completed
 * went to guest os > then clicked install vmware tools
