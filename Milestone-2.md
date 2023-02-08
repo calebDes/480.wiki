@@ -1,7 +1,15 @@
 **Day 1**
 **getting DC1 installation**
-(I lost all of my screen shots of day one accidentally closed the tab losing my screenshots)
-
+(I lost all of my screenshots of day one because I accidentally closed the tab losing my screenshots I took some of your video instead)
+* pull the windows server file from Devins 192.168.3.120:8000
+* create a new VM and customize the settings
+![image](https://user-images.githubusercontent.com/58434225/217408823-bab71946-373c-4fe8-b067-3fda55a85873.png)
+* Set drive as the iso from Devin's page, change the hard drive to thin
+* upon boot choose desktop experience 
+* go into powershell and input _sconfig_
+* change update settings to manual
+* set date and time
+* apply all updates and wait 
 **Day 2**
 * update of windows completed
 * went to guest os > then clicked install vmware tools
@@ -10,6 +18,11 @@
 * get windows-prep file and configure it and run it
 ![image](https://user-images.githubusercontent.com/58434225/217385217-25779441-d6ba-4805-bc4d-63019775eddf.png)
 ![image](https://user-images.githubusercontent.com/58434225/217388967-94079155-8e28-43f6-83a6-33949aeefdbd.png)
+* reboot box then copy this line and paste it into the powershell
+![image](https://user-images.githubusercontent.com/58434225/217407447-b3cfc2ae-270f-4bfd-ad35-af7c0702c659.png)
+* this should restart your box after you should go back into the settings of the VM and change the drive from the iso to the host device
+* take a snap shot of the VM
+
 
 
 
