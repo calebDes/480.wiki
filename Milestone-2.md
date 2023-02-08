@@ -23,6 +23,17 @@
 ![image](https://user-images.githubusercontent.com/58434225/217407447-b3cfc2ae-270f-4bfd-ad35-af7c0702c659.png)
 * this should restart your box after you should go back into the settings of the VM and change the drive from the iso to the host device
 * take a snap shot of the VM
+* configure IP
+![image](https://user-images.githubusercontent.com/58434225/217411693-8f07926e-c0b9-4c80-bfdd-0d6c5e81d270.png)
+* change adapter to 480 wan
+![image](https://user-images.githubusercontent.com/58434225/217414121-0bfdddde-a383-40a6-9fb5-22fbddbe553c.png)
+* sconfig choose 2 and change name to dc1
+
+**active directory/DNS**
+* Add-WindowsFeature AD-Domain-Services
+* Install-ADDSForest -DomainName vdom.local -InstallDNS
+
+**Create a PTR**
 
 
 
