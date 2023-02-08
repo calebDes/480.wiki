@@ -30,10 +30,18 @@
 * sconfig choose 2 and change name to dc1
 
 **active directory/DNS**
-* Add-WindowsFeature AD-Domain-Services
+* Add-WindowsFeature AD-Domain-Services -IncludeManagementTools
 * Install-ADDSForest -DomainName vdom.local -InstallDNS
+* Get-Command -Module ADDSDeployment
+* Install-ADDSForest -DomainName caleb.local
+* Get-ADDomain
+* restart 
+* get-ADComputer | Format-Table DNSHostName, Enabled, Name, SamAccountName
+* Get-WindowsFeature | where {($_.name -like “DNS”)}
+* 
 
-**Create a PTR**
+
+
 
 
 
