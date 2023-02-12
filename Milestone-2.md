@@ -38,7 +38,9 @@
 * restart 
 * get-ADComputer | Format-Table DNSHostName, Enabled, Name, SamAccountName
 * Get-WindowsFeature | where {($_.name -like “DNS”)}
-* 
+* Add-DnsServerPrimaryZone -NetworkId "10.0.17.0/24" -ReplicationScope "Domain"
+* Add-DnsServerResourceRecordA -Name "mgmt1" -ZoneName "hermione.local" -AllowUpdateAny -IPv4Address "10.0.17.100" -CreatePtr
+
 
 
 
