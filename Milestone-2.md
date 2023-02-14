@@ -39,7 +39,14 @@
 * get-ADComputer | Format-Table DNSHostName, Enabled, Name, SamAccountName
 * Get-WindowsFeature | where {($_.name -like “DNS”)}
 * Add-DnsServerPrimaryZone -NetworkId "10.0.17.0/24" -ReplicationScope "Domain"
-* Add-DnsServerResourceRecordA -Name "mgmt1" -ZoneName "hermione.local" -AllowUpdateAny -IPv4Address "10.0.17.100" -CreatePtr
+* Add-DnsServerResourceRecordA -Name "mgmt1" -ZoneName "caleb.local" -AllowUpdateAny -IPv4Address "10.0.17.100" -CreatePtr
+* Add-DnsServerResourceRecordPtr -Name "dc1" -ZoneName "caleb.local" -AllowUpdateAny -IPv4Address "10.0.17.4"
+* Add-DnsServerResourceRecordA -Name "480-fw" -ZoneName "caleb.local" -AllowUpdateAny -IPv4Address "10.0.17.2" -CreatePtr
+* Add-DnsServerResourceRecordA -Name "vcenter.caleb.local" -ZoneName "caleb.local" -AllowUpdateAny -IPv4Address "10.0.17.3" -CreatePtr
+* Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0
+* Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+
+
 
 
 
