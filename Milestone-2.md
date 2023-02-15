@@ -39,12 +39,23 @@
 * get-ADComputer | Format-Table DNSHostName, Enabled, Name, SamAccountName
 * Get-WindowsFeature | where {($_.name -like “DNS”)}
 * Add-DnsServerPrimaryZone -NetworkId "10.0.17.0/24" -ReplicationScope "Domain"
+* Add-DnsServerForwarder -IPAddress 8.8.8.8 -Passthru
+* Remove-DnsServer ResourceRecord -Name vcenter.caleb.local -ZoneName "caleb.local" -rrtype A -Force
 * Add-DnsServerResourceRecordA -Name "mgmt1" -ZoneName "caleb.local" -AllowUpdateAny -IPv4Address "10.0.17.100" -CreatePtr
-* Add-DnsServerResourceRecordPtr -Name "dc1" -ZoneName "caleb.local" -AllowUpdateAny -IPv4Address "10.0.17.4"
+* Add-DnsServerResourceRecordA -Name "dc1" -ZoneName "caleb.local" -AllowUpdateAny -IPv4Address "10.0.17.4"
 * Add-DnsServerResourceRecordA -Name "480-fw" -ZoneName "caleb.local" -AllowUpdateAny -IPv4Address "10.0.17.2" -CreatePtr
 * Add-DnsServerResourceRecordA -Name "vcenter.caleb.local" -ZoneName "caleb.local" -AllowUpdateAny -IPv4Address "10.0.17.3" -CreatePtr
 * Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0
 * Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+* Install-WindowsFeature DHCP –IncludeManagementTools
+* netsh dhcp add securitygroups
+* Restart-service dhcpserver
+* Add-DHCPServerv4Scope -Name "Employee Scope" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
+* Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain caleb.local -DnsServer 10.0.17.4 -Router 10.0.17.2
+* Get-DhcpServerv4Scope
+
+**Domain admin**
+![image](https://user-images.githubusercontent.com/58434225/219082310-adce7509-3e5b-4b68-af3a-6dee3df85eae.png)
 
 
 
