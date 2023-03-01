@@ -55,7 +55,12 @@
 * Get-DhcpServerv4Scope
 
 **Domain admin**
+
 ![image](https://user-images.githubusercontent.com/58434225/219082310-adce7509-3e5b-4b68-af3a-6dee3df85eae.png)
+
+* Apply new dns to other networks
+
+![image](https://user-images.githubusercontent.com/58434225/222194214-ff671d32-b412-4955-b4a9-c07c7015f518.png)
 
 
 
