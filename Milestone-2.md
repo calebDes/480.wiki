@@ -62,6 +62,11 @@
 
 ![image](https://user-images.githubusercontent.com/58434225/222194214-ff671d32-b412-4955-b4a9-c07c7015f518.png)
 
+* had to do this to ping domain caleb.local
+
+![image](https://user-images.githubusercontent.com/58434225/226916163-2670b934-be6c-4dfd-a3c6-2b1e2828c360.png)
+
+
 
 
 
