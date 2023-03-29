@@ -22,6 +22,24 @@
 **create ad cs account**
 ![image](https://user-images.githubusercontent.com/58434225/227656948-8c7e3a58-88da-48f6-b4de-549268665e97.png)
 
+**got help up here**
+![image](https://user-images.githubusercontent.com/58434225/228590218-c71a7692-8390-494a-9c2b-f82cf76def93.png)
+
+
+**Powershell, PowerCLI, and clone**
+* sudo snap install powershell --classic
+* pwsh
+* Write-Host $PSVersionTable
+* Install-Module VMware.PowerCLI -Scope CurrentUser
+* Get-Module VMware.PowerCLI -ListAvailable
+* Set-PowerCLIConfiguration -InvalidCertificateAction Ignore
+* Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
+
+**(because I couldn't get a cert through open ssl I had to uses the vshere account for this step)**
+![image](https://user-images.githubusercontent.com/58434225/228590784-770b696f-ed2e-430f-ad63-d73b521fd7af.png)
+![image](https://user-images.githubusercontent.com/58434225/228590921-e27a04f2-854e-4f41-9778-f95500b59ee8.png)
+![image](https://user-images.githubusercontent.com/58434225/228590996-4921260a-75ee-46f6-95f3-a81d2fd39809.png)
+
 
 
 
