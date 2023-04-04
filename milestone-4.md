@@ -36,15 +36,22 @@
 * Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
 
 **(because I couldn't get a cert through open ssl I had to uses the vshere account for this step)**
+
 ![image](https://user-images.githubusercontent.com/58434225/228590784-770b696f-ed2e-430f-ad63-d73b521fd7af.png)
 ![image](https://user-images.githubusercontent.com/58434225/228590921-e27a04f2-854e-4f41-9778-f95500b59ee8.png)
 ![image](https://user-images.githubusercontent.com/58434225/228590996-4921260a-75ee-46f6-95f3-a81d2fd39809.png)
 
 **create new folders**
+
 ![image](https://user-images.githubusercontent.com/58434225/229404001-b709484e-f727-48f2-9bb1-645c55ed1d46.png)
 
+**pulled iso**
 
+![image](https://user-images.githubusercontent.com/58434225/229654921-e02e283a-1f35-4d20-a8a7-7fbad01f6377.png)
 
+**created new vm**
+
+![image](https://user-images.githubusercontent.com/58434225/229656512-5a0f80b2-8bc9-4b51-a7a2-8ff88e366887.png)
 
 
 
