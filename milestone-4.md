@@ -57,8 +57,8 @@
 
 ![image](https://user-images.githubusercontent.com/58434225/229657037-0c898c3b-4d1b-4d9d-9a20-d6b3181c565b.png)
 
-
-
-
-
-
+**PWSH**
+![image](https://user-images.githubusercontent.com/58434225/229659618-302470af-5c50-47ea-a36f-23c58b2e9e98.png)
+![image](https://user-images.githubusercontent.com/58434225/229659706-293efda1-df8a-40fd-bb0e-d05aa8cdfb7a.png)
+![image](https://user-images.githubusercontent.com/58434225/229659794-66dd0195-daac-4efb-b875-5c3e3ee0f735.png)
+![image](https://user-images.githubusercontent.com/58434225/229659866-59a3a76f-2705-407d-a49a-f24fa7a8ac02.png)
