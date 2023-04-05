@@ -6,3 +6,9 @@
 ![image](https://user-images.githubusercontent.com/58434225/229672647-2dd1bb05-1eea-4e39-b3b0-c7bacf04f42e.png)
 
 **Build a module skeleton**
+![image](https://user-images.githubusercontent.com/58434225/230130327-0a7bc1dd-fabf-4de1-8dc6-28199586b929.png)
+![image](https://user-images.githubusercontent.com/58434225/230130468-d394dce7-d7bb-4904-8c78-f8e044977324.png)
+![image](https://user-images.githubusercontent.com/58434225/230130626-6c4bd261-311a-4f23-8d21-9bb9f23ceec4.png)
+![image](https://user-images.githubusercontent.com/58434225/230130891-f76330a0-24a1-4444-8886-3cc107032a04.png)
+![image](https://user-images.githubusercontent.com/58434225/230130071-5fd00ea0-de10-47ee-8bd3-11c6b9324832.png)
+
