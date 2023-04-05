@@ -25,6 +25,10 @@
 **got help up here**
 ![image](https://user-images.githubusercontent.com/58434225/228590218-c71a7692-8390-494a-9c2b-f82cf76def93.png)
 
+**add identity source**
+![image](https://user-images.githubusercontent.com/58434225/230105340-c0e9df27-da29-449b-909b-43b0dd879271.png)
+
+added vcenter-admins to administrator groups
 
 **Powershell, PowerCLI, and clone**
 * sudo snap install powershell --classic
