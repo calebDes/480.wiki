@@ -13,4 +13,8 @@
 ![image](https://user-images.githubusercontent.com/58434225/230130071-5fd00ea0-de10-47ee-8bd3-11c6b9324832.png)
 (still didn't have my admin account at this point so was doing this with the administrator@vsphere.local)
 ![image](https://user-images.githubusercontent.com/58434225/230830215-aacd157e-f17e-4bd6-9d6f-580bb0adcd4e.png)
+![image](https://user-images.githubusercontent.com/58434225/231054264-9fd17898-6ea5-4f4c-aa66-40eb12e32384.png)
+![image](https://user-images.githubusercontent.com/58434225/231054618-f463f6ad-222f-43c7-9f18-7907720880f3.png)
+![image](https://user-images.githubusercontent.com/58434225/231056055-c79cd491-addb-4d49-af56-9ef3032ddafe.png)
+
 
