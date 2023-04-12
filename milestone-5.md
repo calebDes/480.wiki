@@ -21,6 +21,8 @@
 (end of video)
 
 **created linked clone**
+![image](https://user-images.githubusercontent.com/58434225/231491564-ef5fe9fc-49ed-4653-bfa1-11817958474c.png)
+
 
 
 
