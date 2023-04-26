@@ -8,4 +8,6 @@
 * chmod 777 rhel-sealer.sh
 * sudo ./rhel-sealer.sh
 
+**DHCP Services on fw-blue1 and a static (or dynamic) route on 480-fw**
+
 
