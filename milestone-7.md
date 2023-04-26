@@ -10,4 +10,11 @@
 
 **DHCP Services on fw-blue1 and a static (or dynamic) route on 480-fw**
 
+480-fw static route
+
+![image](https://user-images.githubusercontent.com/58434225/234715019-c2ecceed-d201-4df2-a842-678c2687552a.png)
+
+
+
+
 
