@@ -33,6 +33,10 @@ used my cloner function to create 3 linked rocky clones that appear on the 480_l
 
 **7.3 Post Provisioning Rocky-1-3 with Ansible**
 
+get ssh-pub key
+
+![image](https://user-images.githubusercontent.com/58434225/235573191-a8129938-16ae-44ff-82a6-5c24f3f9210d.png)
+
 
 
 
