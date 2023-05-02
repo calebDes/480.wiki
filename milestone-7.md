@@ -48,7 +48,15 @@ view the linux.yaml file and rocky-play.yml in my code to see the configuration
 
 **7.4  Post Provisioning Ubuntu 1-2 with Ansible**
 
-used my previous clone function to clone the Ubuntu base server and create ubuntu-1 and ubuntu-2 
+created two ubuntu servers ubuntu-1/ubuntu-2:
+
+followed these steps then cloned
+
+https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server
+
+
+
+
 
 
 
