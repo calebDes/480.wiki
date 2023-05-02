@@ -20,6 +20,20 @@
 
 ![image](https://user-images.githubusercontent.com/58434225/234732487-bb4bdd08-1433-482f-9428-1e0ef818e644.png)
 
+used my cloner function to create 3 linked rocky clones that appear on the 480_lan dhcp
+
+![image](https://user-images.githubusercontent.com/58434225/235560637-7ed6f0a1-d5dd-44d7-833f-815743c1d8f8.png)
+
+![image](https://user-images.githubusercontent.com/58434225/235560915-9e2aeec8-2f1b-4d18-828f-c64747da4a50.png)
+
+![image](https://user-images.githubusercontent.com/58434225/235560967-6fb671aa-4186-4635-b0e7-e45da05367c1.png)
+
+![image](https://user-images.githubusercontent.com/58434225/235561029-1753b7d8-398c-43c6-add8-902244742400.png)
+
+
+**7.3 Post Provisioning Rocky-1-3 with Ansible**
+
+
 
 
 
