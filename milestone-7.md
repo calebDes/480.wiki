@@ -35,9 +35,18 @@ used my cloner function to create 3 linked rocky clones that appear on the 480_l
 
 get ssh-pub key
 
+view the linux.yaml file and rocky-play.yml in my code to see the configuration
+
 ![image](https://user-images.githubusercontent.com/58434225/235573191-a8129938-16ae-44ff-82a6-5c24f3f9210d.png)
 
+![image](https://user-images.githubusercontent.com/58434225/235577014-ae18bfdc-0e32-4da8-8327-f7fbc916b76d.png)
+![image](https://user-images.githubusercontent.com/58434225/235577148-3445897b-6d97-46a7-a461-49baf7a9c5e0.png)
 
+![image](https://user-images.githubusercontent.com/58434225/235577207-1a1c6c2c-acae-463b-9b4b-8317b1bf9c34.png)
+![image](https://user-images.githubusercontent.com/58434225/235577262-9cc74dd8-06f5-42b1-9765-ebd6a6cf5eaa.png)
+![image](https://user-images.githubusercontent.com/58434225/235577306-5dc17366-1ca0-4846-a1b1-0feecef46a29.png)
+
+**7.4  Post Provisioning Ubuntu 1-2 with Ansible**
 
 
 
