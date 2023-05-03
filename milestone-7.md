@@ -54,7 +54,14 @@ followed these steps then cloned
 
 https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server
 
+ran play book
 
+![image](https://user-images.githubusercontent.com/58434225/235817703-24b69a51-236a-4c31-82f4-e92c19046ef1.png)
+![image](https://user-images.githubusercontent.com/58434225/235817660-9d9c6aed-dcb8-43da-a4dc-6ccc89b7ff3b.png)
+
+new ips
+
+![image](https://user-images.githubusercontent.com/58434225/235817751-4b585675-b463-4b00-b11a-ababe776dcfc.png)
 
 
 
